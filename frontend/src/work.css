@@ -1,0 +1,492 @@
+.workspace-bar,
+.file-row,
+.workspace-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.workspace-bar h2 {
+  font-size: 17px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workspace-bar > div,
+.workspace-bar > button {
+  flex-shrink: 0;
+}
+.work-page .outlined {
+  height: 35px;
+}
+.work-page .model-scores > .panel {
+  padding: 13px 17px;
+  gap: 5px;
+}
+.risk-scores {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.work-page .model-scores small {
+  font-size: 12px;
+}
+.work-page .model-scores strong {
+  white-space: nowrap;
+}
+.risk-repricing {
+  position: fixed;
+  right: var(--pad);
+  bottom: var(--foot);
+  background: var(--panel);
+  padding: 5px 8px;
+  z-index: 2;
+}
+.risk-middle,
+.risk-bottom,
+.study-layout {
+  display: grid;
+  gap: var(--gap);
+  min-height: 0;
+}
+.risk-middle {
+  grid-template-columns: minmax(0, 2.3fr) minmax(305px, 1fr);
+  flex: 1;
+}
+.risk-bottom {
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  flex: 1;
+}
+.ledger,
+.shock-panel,
+.risk-matrix,
+.results-table,
+.study-form,
+.study-output {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.work-page table {
+  font-size: 12.5px;
+  text-align: right;
+  white-space: nowrap;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.work-page td,
+.work-page th {
+  padding: 0 11px;
+  height: clamp(34px, 4.4vh, 50px);
+  border-bottom: 1px solid var(--line);
+}
+.work-page th {
+  position: sticky;
+  top: 0;
+  background: #15191f;
+  color: var(--sub);
+  font-size: 11.5px;
+  font-weight: 510;
+  height: 34px;
+  z-index: 1;
+}
+.work-page :is(td, th):first-child {
+  text-align: left;
+  padding-left: 18px;
+}
+.work-page :is(td, th):last-child {
+  padding-right: 17px;
+}
+.work-page tbody tr:hover,
+.net-row {
+  background: #ffffff05;
+}
+.work-page .mark {
+  height: 22px;
+  width: 22px;
+}
+.work-page .mark svg {
+  width: 15px;
+  height: 15px;
+}
+.ledger td span:not(.mark) {
+  color: var(--sub);
+  font-size: 11.5px;
+}
+.ledger td button:hover,
+.ledger td button:hover span {
+  color: var(--amber);
+}
+.ledger td .icon {
+  width: 20px;
+  height: 24px;
+}
+.ledger .switch {
+  margin-left: -6px;
+}
+.shock-fields {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  flex: 1;
+  padding: 0 19px;
+  gap: 4px;
+  overflow: auto;
+}
+.shock-fields label {
+  font-size: 12px;
+  color: var(--sub);
+}
+.shock-fields b {
+  float: right;
+  color: var(--ink);
+  font: 500 13px Mono;
+}
+.shock-fields input {
+  display: block;
+  width: 100%;
+  margin: 7px 0;
+  cursor: pointer;
+  height: 5px;
+}
+.shock-fields .switch button {
+  flex: 1;
+  padding-inline: 4px;
+}
+.risk-scroll {
+  flex: 1;
+  overflow: auto;
+  padding: 5px 15px 14px 10px;
+}
+.stress-grid {
+  min-width: 490px;
+  display: grid;
+  height: 100%;
+  min-height: 172px;
+  grid-template-columns: 54px repeat(7, minmax(0, 1fr));
+  grid-template-rows: repeat(8, minmax(0, 1fr));
+  gap: 3px;
+  font: 500 12px Mono;
+}
+.stress-grid span {
+  align-self: center;
+  text-align: center;
+  font: 500 11px Inter;
+  color: var(--sub);
+}
+.stress-grid button {
+  border-radius: 3px;
+  color: white;
+  overflow: auto;
+}
+.stress-grid button:hover,
+.base-cell {
+  outline: 1px solid var(--amber);
+  outline-offset: 0;
+}
+.stress-grid .base-cell {
+  outline-width: 2px;
+}
+.project-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.project-form label,
+.project-inputs label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--sub);
+  cursor: auto;
+  align-content: start;
+  grid-template-columns: 100%;
+}
+.project-form input,
+.project-inputs :is(select, input, textarea) {
+  width: 100%;
+  border: 1px solid #30363f;
+  border-radius: 6px;
+  background: #0b0e12;
+  color: var(--ink);
+  padding: 8px 10px;
+  font-size: 13px;
+  min-height: 36px;
+  outline: none;
+}
+.project-inputs textarea {
+  font: 12px/1.55 Mono;
+  resize: vertical;
+}
+.project-form input:focus,
+.project-inputs :is(select, input, textarea):focus {
+  border-color: var(--amber);
+}
+.file-row {
+  justify-content: space-between;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+.file-row button:hover {
+  color: var(--amber);
+}
+main.research-page {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-columns: 1fr auto;
+}
+.experiment:not([hidden]) {
+  display: contents;
+}
+.study-tabs {
+  justify-self: start;
+  align-self: center;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+.study-tabs.switch button {
+  height: 28px;
+}
+.workspace-actions {
+  gap: 8px;
+  justify-self: end;
+}
+.study-layout,
+.research-page > .method-note {
+  grid-column: 1/-1;
+}
+.study-layout {
+  grid-template-columns: clamp(270px, 22vw, 365px) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+.study-output {
+  gap: var(--gap);
+}
+.study-output[aria-busy="true"] {
+  opacity: 0.65;
+}
+.study-output .model-scores .panel:first-child strong,
+.daily td:first-child {
+  color: var(--amber);
+}
+.study-form .project-inputs {
+  padding: 18px;
+  overflow: auto;
+  gap: clamp(10px, 1.85vh, 23px) 13px;
+  min-width: 0;
+}
+.study-run {
+  display: grid;
+  text-align: center;
+  gap: 10px;
+  margin-top: auto;
+  padding: 14px 18px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+.study-run p {
+  max-height: 65px;
+  overflow: auto;
+}
+.study-run small {
+  font-size: 11px;
+}
+.study-output .results-table {
+  height: clamp(266px, 33.5vh, 382px);
+}
+.study-output .results-table td {
+  height: clamp(30px, 3.93vh, 49px);
+}
+.study-output .results-table h2 {
+  white-space: nowrap;
+  margin-right: 12px;
+}
+.results-table .caution,
+.study-output .caution {
+  padding: 10px 17px;
+  font-size: 12px;
+}
+.results-table tr:has(button) {
+  cursor: pointer;
+}
+.daily {
+  background: #ff962e0b;
+}
+.compare-row {
+  background: #76adff0b;
+}
+.compare-row td:first-child {
+  color: #76adff;
+}
+.daily td:first-child,
+.compare-row td:first-child {
+  font-weight: 600;
+  box-shadow: inset 2px 0;
+}
+@media (max-height: 850px), (max-width: 1250px) {
+  .work-page .model-scores > .panel {
+    padding: 9px 12px;
+    gap: 3px;
+  }
+  .work-page .model-scores strong {
+    font-size: 17px;
+  }
+  .work-page .panel-heading {
+    padding-inline: 13px;
+    height: 43px;
+    min-height: 43px;
+  }
+  .work-page :is(td, th) {
+    font-size: 11px;
+    padding-inline: 7px;
+    height: 32px;
+  }
+  .work-page th {
+    height: 29px;
+  }
+  .study-form .project-inputs {
+    padding: 12px;
+    gap: 10px;
+  }
+  .study-form .project-inputs :is(input, select) {
+    min-height: 30px;
+    padding: 6px 8px;
+  }
+  .study-run {
+    padding: 9px 12px;
+    gap: 6px;
+  }
+  .work-page .switch button {
+    padding-inline: 9px;
+    font-size: 11px;
+  }
+  .work-page .method-note,
+  .work-page small {
+    font-size: 11px;
+  }
+  .risk-scroll {
+    padding: 2px 10px 9px 5px;
+  }
+  .stress-grid {
+    font-size: 11px;
+  }
+  .shock-fields {
+    padding-inline: 12px;
+  }
+  .work-page .line-keys {
+    padding: 9px 13px;
+  }
+}
+@media (max-width: 1050px) {
+  .study-output .results-table small,
+  .ledger small {
+    display: none;
+  }
+  .work-page .switch button {
+    padding-inline: 6px;
+  }
+  .risk-middle,
+  .risk-bottom {
+    grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr);
+  }
+  .workspace-bar {
+    gap: 7px;
+  }
+}
+@media (max-width: 930px) {
+  main.research-page,
+  .study-layout,
+  .risk-middle,
+  .risk-bottom {
+    display: flex;
+    flex-direction: column;
+  }
+  .workspace-bar,
+  .workspace-bar > div,
+  .workspace-actions,
+  .study-tabs {
+    flex-wrap: wrap;
+    max-width: 100%;
+    gap: 5px;
+  }
+  main.work-page .model-scores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .work-page .convergence,
+  .ledger,
+  .shock-panel,
+  .risk-matrix {
+    min-height: 300px;
+  }
+  .ledger,
+  .risk-matrix {
+    height: 330px;
+  }
+  .work-page .panel-heading {
+    flex-wrap: wrap;
+    height: auto;
+    padding-block: 7px;
+  }
+  .work-page h2,
+  .workspace-bar h2 {
+    font-size: 14px;
+  }
+  .work-page .panel-heading small {
+    display: none;
+  }
+  .work-page .outlined {
+    font-size: 11px;
+    padding-inline: 7px;
+  }
+}
+.results-table button[aria-pressed="true"] {
+  background: none;
+  color: inherit;
+}
+.study-guide {
+  margin: 12px 18px;
+  padding: 15px 0 0;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--sub);
+}
+.study-guide strong {
+  display: block;
+  font-weight: 550;
+  margin-bottom: 5px;
+  color: var(--ink);
+}
+@media (max-height: 885px) {
+  .study-guide {
+    display: none;
+  }
+}
+@media (max-height: 750px) and (min-width: 931px) {
+  main.work-page {
+    min-height: 720px;
+    gap: 9px;
+    padding-top: calc(var(--head) + 10px);
+    padding-bottom: calc(var(--foot) + 10px);
+  }
+  .study-output,
+  .study-layout,
+  .risk-middle,
+  .risk-bottom {
+    gap: 9px;
+  }
+  .study-output .results-table {
+    height: 256px;
+  }
+  .stress-grid {
+    min-height: 159px;
+  }
+  .work-page .panel-heading {
+    height: 39px;
+    min-height: 39px;
+  }
+  .work-page .model-scores > .panel {
+    gap: 2px;
+    padding: 7px 12px;
+  }
+}

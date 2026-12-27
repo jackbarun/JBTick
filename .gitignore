@@ -1,0 +1,20 @@
+.env*
+.venv/
+.runtime/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+data/
+*.zip
+*.log
+.DS_Store
+
+.ruff_cache/
+
+# Personal exports placed in the project root
+/JBTick-*.pdf
+/JBTick-*.json
+/JBTick-*-SHA256SUMS.txt

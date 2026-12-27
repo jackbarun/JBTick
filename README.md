@@ -2,7 +2,7 @@
 
 **1.0.0** · Windows x64 portable · React + TypeScript · FastAPI + NumPy · SQLite
 
-**[Download JBTick for Windows x64 (40 MB)](https://github.com/jackbarun/JBTick/releases/download/v1.0.0/JBTick-1.0.0-Windows-x64.zip)** · [Release notes and checksums](https://github.com/jackbarun/JBTick/releases/tag/v1.0.0)
+**[Download JBTick for Windows x64 (40 MB)](https://raw.githubusercontent.com/jackbarun/JBTick/dc76b8d4073563006e200bc8e45336ab4bd64fbc/v1.0.0/JBTick-1.0.0-Windows-x64.zip)** · [Release notes and checksums](https://github.com/jackbarun/JBTick/releases/tag/v1.0.0)
 
 Extract the entire ZIP and double-click **Start JBTick.cmd**. The demo runs locally in your browser without an account. [Setup and troubleshooting](#run-on-windows-11-x64)
 
@@ -52,7 +52,7 @@ Your learning progress, saved portfolios and research runs, watchlist, profile i
 
 **Troubleshooting** · Double-click **Check installation.cmd** in the extracted folder. It tests the local server, data, pricing workflow, storage and PDF generation with a temporary profile. A successful check ends with “JBTick 1.0.0 installation check passed.” See [Windows acceptance checks](docs/VALIDATION.md) for details.
 
-**Source archive** · `JBTick-1.0.0-Source.zip` contains the repository files. It requires the development tools below. The portable archive runs offline with no separate development tools.
+**Source archive** · [JBTick-1.0.0-Source.zip](https://raw.githubusercontent.com/jackbarun/JBTick/refs/heads/downloads/v1.0.0/JBTick-1.0.0-Source.zip) contains the repository files. It requires the development tools below. The portable archive runs offline with no separate development tools.
 
 ## Learn the essentials
 
